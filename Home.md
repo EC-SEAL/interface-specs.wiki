@@ -1,4 +1,2 @@
-Welcome to the 
-
-### SEAL interface-specs wiki!
-[0. ESMO Gateway Service Discovery](ESMO Gateway Service Discovery)
+### SEAL interface-specs wiki
+[1. SEAL Sesseion variables](session-variables)
