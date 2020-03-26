@@ -1,0 +1,11 @@
+| Variable | Description | Set by   | Used by | Format | structure | Possible values |
+| -------- |:-----------:|:---------|:--------| :-----:|:---------:| ----------------|
+| authenticationSet | Stores the authenticated identity (eIDAS or eduGAIN)  | edugain-idp, eidas-idp-ms | apigw-client, derivation| String | attributeSet | - |
+| ClientCallbackAddr | URL callback address to module that sent the front-channel API | dashboard, request-manager ms |edugain-idp, eidas-idp-ms, perseal, vc-issuer, link-service, derivation| String | URL|- || edugain-session| Identifier used to retrieve session on response from eduGAIN IdP | edugain-idp |edugain-idp| String | - |- |
+| eidas-session| Identifier used to retrieve session on response from eIDAS IdP | eidas-idp-ms |eidas-idp-ms| String | - |- |
+| derivation| Type of derivation requested | apigw-client |derivation| String | - |Null, UUID|
+| PDS      | Type of Personal Data Store | apigw-client, request-manager | perseal | String | - |Null ,localMobile, remoteMobile, Browser, googleDrive, oneDrive |
+| linking| Type of linking requested| apigw-client |link-service| String | - | Manual, Automatic|
+| lnkReqID| linking Id used to query link request status| link-service |dashboard| String | - | - |
+| spRequestEP | The SPms end point that the SP has sent request to | SPms |request-manager| String | - | Null, Authentication, PDS, uportSSIwallet |
+| ssiWallet| The wallet type requested | SPms, apigw-client |request-manager, vc-issuer| String | - | Null, uPort |
