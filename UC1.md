@@ -7,7 +7,7 @@ This use case concerns the user accessing the SEAL Service through the Mobile or
 Links to the use case sequnece diagrams supported are given below:
  
 
-[Use Case 1.01 - Authentication Identity Access - deprectaed as authenticated access no longer required](https://github.com/EC-SEAL/interface-specs/blob/master/images/UC1_01_initial_login_and_eIDAS_authentication_v6.png)
+[Use Case 1.01 - Authentication Identity Access (DEPRECATED - Authenticated access no longer required](https://github.com/EC-SEAL/interface-specs/blob/master/images/UC1_01_initial_login_and_eIDAS_authentication_v6.png)
 
 [Use Case 1.02 - Access Mobile / Web Dashboard with local PDS  (mobile / browser)](https://github.com/EC-SEAL/interface-specs/blob/master/images/UC1_02_dashboard_app_local_datastore_access_v4.png)
 
