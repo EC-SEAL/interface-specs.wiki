@@ -1,4 +1,4 @@
-### SEAL Use Case 8 - Service Provider wants to authenticate a user and/or verify linked identity attributes
+### SEAL Use Case 8 - Service Provider can authenticate a user and/or verify linked identity attributes
 
 SEAL supports 3 separate End Points for a Service Provider (SP) to request:
 
