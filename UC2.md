@@ -12,4 +12,4 @@ Links to the use case sequence diagrams supported are given below:
 
 [Use Case 2.04 - User configures and loads cloud PDS in settings menu (SSI User)](https://github.com/EC-SEAL/interface-specs/blob/master/images/UC2_04_dashboard_setting_configure_and_load_cloud_datastore_v1.png)
 
-[Use Case 2.05 - User configures and creates cloud PDS  in settings menu (SSI User)](https://github.com/EC-SEAL/interface-specs/blob/master/images/UC2_05_dashboard_setting_configure_and_create_cloud_datastore_v1.png)
+[Use Case 2.05 - User configures and creates cloud PDS  in settings menu (SSI User)](https://github.com/EC-SEAL/interface-specs/blob/master/images/UC2_05_dashboard_setting_configure_and_create_cloud_datastore_v2.png)
