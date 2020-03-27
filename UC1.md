@@ -4,7 +4,7 @@ This use case concerns the user accessing the SEAL Service through the Mobile or
 
 2. a user accessing by use of their Self-Sovereign Wallet.
 
-Links to the use case sequnece diagrams supported are given below:
+Links to the use case sequence diagrams supported are given below:
  
 
 [Use Case 1.01 - Authentication Identity Access (DEPRECATED - Authenticated access no longer required](https://github.com/EC-SEAL/interface-specs/blob/master/images/UC1_01_initial_login_and_eIDAS_authentication_v6.png)
