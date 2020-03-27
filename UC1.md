@@ -7,6 +7,18 @@ This use case concerns the user accessing the SEAL Service through the Mobile or
 Links to the use case sequnece diagrams supported are given below:
  
 
-[Use Case 1.1 - Derived UUID](UC1_1)
+[Use Case 1.1 - Authentication Identity Access - deprectaed as authenticated access no longer required](https://github.com/EC-SEAL/interface-specs/blob/master/images/UC1_01_initial_login_and_eIDAS_authentication_v6.png)
 
-[Use Case 1.2 - Derived UUID](UC1_02_dashboard_app_local_datastore_access%20v4.png)
+[Use Case 1.2 - Access Mobile / Web Dashboard with local PDS  (mobile / browser)](https://github.com/EC-SEAL/interface-specs/blob/master/images/UC1_02_dashboard_app_local_datastore_access_v4.png)
+
+[Use Case 1.3 - Access Mobile / Web Dashboard with cloud PDS ]()
+
+[Use Case 1.4 - First access to Mobile / Web Dashboard with SSI Wallet]()
+
+[Use Case 1.5 - First access to Mobile / Web dashboard with local PDS (mobile / browser)]()
+
+[Use Case 1.6 - First access to Mobile/Web Dashboard with cloud PDS]()
+
+[Use Case 1.7 - Access Web Dashboard App with mobile PDS]()
+
+
