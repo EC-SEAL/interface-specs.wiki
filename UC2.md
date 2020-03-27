@@ -1,4 +1,4 @@
-### SEAL Use case 2 - User configures a persistence storage
+### SEAL Use Case 2 - User configures a persistence storage
 This use case concerns the user configuring their Personal Data Store (PDS), be it on a mobile device, a local browser or in a cloud dservice such as Google Drive or OneDrive.
 
 Links to the use case sequence diagrams supported are given below:
