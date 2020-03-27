@@ -1,4 +1,4 @@
-### SEAL Use case 1 - Access SEAL Service
+### SEAL Use Case 1 - Access SEAL Service
 This use case concerns the user accessing the SEAL Service through the Mobile or Web Dashboard App. There are two options available to access the SEAL Service: Either by:
 1. a user accesing by loading his/her Personal Data Store (PDS) into SEAL and proving they own it by deciphering it with a secret password. The user´s PDS may be stored in a mobile device, locally on a browser, or in a cloud service (Google Drive, One Drive are currently supported).
 
