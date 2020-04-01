@@ -1,4 +1,4 @@
-Note: Currently this is not a full list as some session variables are captured in the [interface-specs YAML](https://github.com/EC-SEAL/interface-specs/blob/master/SEAL_Interfaces.yaml) and thus not specified here, such as datSet, dataStore.
+Note: Currently this is not a full list as some session variables are captured in the [interface-specs YAML](https://github.com/EC-SEAL/interface-specs/blob/master/SEAL_Interfaces.yaml) and thus not specified here, such as dataSet, dataStore.
 
 | Variable | Description | Set by   | Used by | Format | structure | Possible values |
 | -------- |:-----------:|:---------|:--------| :-----:|:---------:| ----------------|
