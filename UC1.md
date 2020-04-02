@@ -15,9 +15,9 @@ Links to the use case sequence diagrams supported are given below:
 
 [Use Case 1.04 - First access to Mobile / Web Dashboard with SSI Wallet](https://github.com/EC-SEAL/interface-specs/blob/master/images/UC1_04_SSI_Wallet_Access_v6.png)
 
-[Use Case 1.05 - First access to Mobile / Web dashboard with local PDS (mobile / browser)](https://github.com/EC-SEAL/interface-specs/blob/master/images/UC1_05_dashboard_first_access%20_local_datastore_access_v1.png)
+[Use Case 1.05 - First access to Mobile / Web dashboard with local PDS (mobile / browser)](https://github.com/EC-SEAL/interface-specs/blob/master/images/UC1_05_dashboard_first_access%20_local_datastore_access_v2.png)
 
-[Use Case 1.06 - First access to Mobile/Web Dashboard with cloud PDS](https://github.com/EC-SEAL/interface-specs/blob/master/images/UC1_06_dashboard_first_access%20_cloud_datastore_access_v2.png)
+[Use Case 1.06 - First access to Mobile/Web Dashboard with cloud PDS](https://github.com/EC-SEAL/interface-specs/blob/master/images/UC1_06_dashboard_first_access%20_cloud_datastore_access_v3.png)
 
 [Use Case 1.07 - Access Web Dashboard App with mobile PDS](https://github.com/EC-SEAL/interface-specs/blob/master/images/UC1_07_access_web_dashboard_app_with_mobile_datastore_v2.png)
 
