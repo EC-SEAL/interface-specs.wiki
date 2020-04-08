@@ -10,7 +10,7 @@ SEAL supports 3 separate End Points for a Service Provider (SP) to request:
 Links to the use case sequence diagrams supported are given below:
  
 
-[Use Case 8.01 - SP Authentication Request (eIDAS/eduGAIN)](https://github.com/EC-SEAL/interface-specs/blob/master/images/UC8_01_SP_Authentication_Request_v5.png)
+[Use Case 8.01 - SP Authentication Request for eIDAS or eduGAIN](https://github.com/EC-SEAL/interface-specs/blob/master/images/UC8_01_SP_Authentication_Request_v5.png)
 
 [Use Case 8.02 - SP Attribute Retrieval v3 (Identity Source) - DEPRECATED](https://github.com/EC-SEAL/interface-specs/blob/master/images/UC8_02_SP_Attribute_Retrieval_v3.png)
 
@@ -23,3 +23,6 @@ Links to the use case sequence diagrams supported are given below:
 [Use Case 8.06 - SP Attribute Retrieval from Browser PDS ](https://github.com/EC-SEAL/interface-specs/blob/master/images/UC8_06_SP_Attribute_Retrieval_from_Browser_PDS_v1.png)
 
 [Use Case 8.07 - SP Attribute Retrieval from Cloud PDS ](https://github.com/EC-SEAL/interface-specs/blob/master/images/UC8_07_SP_Attribute_Retrieval_from_Cloud_PDS_v1.png)
+
+[Use Case 8.08 - SP Authentication Request with source discovery on SEAL](https://github.com/EC-SEAL/interface-specs/blob/master/images/UC8_08_SP_Authentication_Discovery_v1.uxf)
+
