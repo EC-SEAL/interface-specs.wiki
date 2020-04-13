@@ -24,5 +24,5 @@ Links to the use case sequence diagrams supported are given below:
 
 [Use Case 8.07 - SP Attribute Retrieval from Cloud PDS ](https://github.com/EC-SEAL/interface-specs/blob/master/images/UC8_07_SP_Attribute_Retrieval_from_Cloud_PDS_v2.png)
 
-[Use Case 8.08 - SP Authentication Request with source discovery on SEAL](https://github.com/EC-SEAL/interface-specs/blob/master/images/UC8_08_SP_Authentication_Discovery_v2.png)
+[Use Case 8.08 - SP Authentication Request with source discovery on SEAL](https://github.com/EC-SEAL/interface-specs/blob/master/images/UC8_08_SP_Authentication_Discovery_v1.png)
 
