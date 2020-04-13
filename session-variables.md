@@ -9,6 +9,7 @@ Note: Currently this is not a full list as some session variables are captured i
 | PDS      | Type of Personal Data Store | apigw-client, request-manager | perseal | String | - |Null ,localMobile, remoteMobile, Browser, googleDrive, oneDrive |
 | linking| Type of linking requested| apigw-client |link-service| String | - | Manual, Automatic|
 | lnkReqID| linking Id used to query link request status| link-service |dashboard| String | - | - |
+| linkRequest| Contains the linking request of 2 dataSets | apigw-client|link-service| String | https://github.com/EC-SEAL/interface-specs/blob/master/SEAL_Interfaces.yaml#L3339 | - |
 | spRequestEP | The SPms end point that indicates the type of request received from the SP | SPms |request-manager| String | - | Null, auth_request, data_query |
 | spRequestSource | If the source is identified in a variable in the query from the SP, this is indicated otherwise it is set as Discovery | SPms |request-manager| String | - | Discovery, PDS, uportSSIwallet, eIDAS, eduGAIN |
 | ssiWallet| The wallet type requested | SPms, apigw-client |request-manager, vc-issuer| String | - | Null, uPort |
