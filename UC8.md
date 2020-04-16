@@ -1,14 +1,15 @@
 ### SEAL Use Case 8 - Service Provider may request to authenticate a user and/or verify linked identity attributes
 
-SEAL supports 3 separate End Points for a Service Provider (SP) to request:
+SEAL supports 2 separate End Points for a Service Provider (SP) to request:
 
-1) Authenticate a user against eIDAS or eduGAIN 
-2) Retrieval of a user´s specific linked identity attributes from a user´s Personal Data Store
-3) Retrieval of a user´s specific linked identity Verifiable Credentials from a user´s SSI Wallet
-
+1) Authentication, with option to specify eIDAS or eduGAIN source (by a variable).
+2) Retrieval of linked identity attribute data, with option to specify one of the following sources (by a variable):
+   - Personal Data Store
+   - Verifiable Credentials from a user´s SSI Wallet
+   - eIDAS
+   - eduGAIN
 
 Links to the use case sequence diagrams supported are given below:
- 
 
 [Use Case 8.01 - SP Authentication Request for eIDAS or eduGAIN](https://github.com/EC-SEAL/interface-specs/blob/master/images/UC8_01_SP_Authentication_Request_v5.png)
 
