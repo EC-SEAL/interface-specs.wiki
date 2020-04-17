@@ -6,6 +6,6 @@ Links to the use case sequence diagrams supported are given below:
 
 [Use Case 7.1 - Auto link 2 dataSets](https://github.com/EC-SEAL/interface-specs/blob/master/images/UC7_01_auto_link_two_dataSets_v0.8.png)
 
-[Use Case 7.2 - Manual 3rd Part link 2 dataSets](https://github.com/EC-SEAL/interface-specs/blob/master/images/UC7_02%20_manual_link_two_dataSets_v0.3.png)
+[Use Case 7.2 - Manual 3rd Part link 2 dataSets](https://github.com/EC-SEAL/interface-specs/blob/master/images/UC7_02%20_manual_link_two_dataSets_v0.4.png)
 
 [Use Case 7.3 - User provides additional evidence & chats with administrator (PENDING)]()
