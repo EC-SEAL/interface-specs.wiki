@@ -6,7 +6,7 @@ Note: Currently this is not a full list as some session variables are captured i
 | ClientCallbackAddr | URL callback address to module that sent the front-channel API | dashboard, request-manager ms |edugain-idp, eidas-idp-ms, perseal, vc-issuer, link-service, derivation| String | URL|- || edugain-session| Identifier used to retrieve session on response from eduGAIN IdP | edugain-idp |edugain-idp| String | - |- |
 | eidas-session| Identifier used to retrieve session on response from eIDAS IdP | eidas-idp-ms |eidas-idp-ms| String | - |- |
 | derivation| Type of derivation requested | apigw-client |derivation| String | - |Null, UUID|
-| PDS      | Type of Personal Data Store | apigw-client, request-manager | perseal | String | - |Null ,localMobile, remoteMobile, Browser, googleDrive, oneDrive |
+| PDS      | Type of Personal Data Store | apigw-client, request-manager | perseal | String | - |Null ,Mobile, Browser, googleDrive, oneDrive |
 | linking| Type of linking requested| apigw-client |link-service| String | - | Manual, Automatic|
 | lnkReqID| linking Id used to query link request status| link-service |dashboard| String | - | - |
 | linkRequest| Contains the linking request of 2 dataSets | apigw-client|link-service| String | https://github.com/EC-SEAL/interface-specs/blob/master/SEAL_Interfaces.yaml#L3339 | - |
