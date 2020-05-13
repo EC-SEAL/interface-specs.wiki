@@ -6,7 +6,7 @@ Links to the use case sequence diagrams supported are given below:
 
 [Use Case 2.01 - Configure and load local mobile PDS in settings menu  (SSI User)](https://github.com/EC-SEAL/interface-specs/blob/master/images/UC2_01_configures_existing_local_mobile_PDS%20_in_settings_v5.png)
 
-[Use Case 2.02 - First save to configure and create a browser PDS (SSI user)](https://github.com/EC-SEAL/interface-specs/blob/master/images/UC2_02_first_save_to_local_browser_datastore_v4.png)
+[Use Case 2.02 - First save to configure and create a browser PDS (SSI user)](https://github.com/EC-SEAL/interface-specs/blob/master/images/UC2_02_first_save_to_local_browser_datastore_v5.png)
 
 [Use Case 2.03 - First save to cloud PDS (SSI user)](https://github.com/EC-SEAL/interface-specs/blob/master/images/UC2_03_dashboard_setting_configure_cloud_datastore_v2.png)
 
