@@ -1,6 +1,6 @@
 ### SEAL Use Case 8 - Service Provider may request to authenticate a user and/or verify linked identity attributes
 
-SEAL supports 2 separate End Points for a Service Provider (SP) to request:
+SEAL supports Service Providers with various verification requests for authentication or identity attributes query as follows:
 
 1) Authentication, with option to specify eIDAS or eduGAIN source (by a variable).
 2) Retrieval of linked identity attribute data, with option to specify one of the following sources (by a variable):
@@ -8,6 +8,7 @@ SEAL supports 2 separate End Points for a Service Provider (SP) to request:
    - Verifiable Credentials from a user´s SSI Wallet
    - eIDAS
    - eduGAIN
+3) No specific request and user can select from any of the verification means supported by SEAL
 
 Links to the use case sequence diagrams supported are given below:
 
