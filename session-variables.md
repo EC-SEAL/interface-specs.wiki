@@ -2,7 +2,7 @@ Note: Currently this is not a full list as some session variables are captured i
 
 | Variable | Description | Set by   | Used by | Format | structure | Possible values |
 | -------- |:-----------:|:---------|:--------| :-----:|:---------:| ----------------|
-| authenticationSet | Stores the authenticated identity (eIDAS or eduGAIN)  | edugain-idp, eidas-idp-ms | apigw-client, derivation| String | attributeSet | - |
+| authenticatedSubject | Stores the authenticated identity (eIDAS or eduGAIN)  | edugain-idp, eidas-idp-ms | apigw-client, derivation| String | dataSet | - |
 | ClientCallbackAddr | URL callback address to module that sent the front-channel API | dashboard, request-manager ms |edugain-idp, eidas-idp-ms, perseal, vc-issuer, link-service, derivation| String | URL|- || edugain-session| Identifier used to retrieve session on response from eduGAIN IdP | edugain-idp |edugain-idp| String | - |- |
 | eidas-session| Identifier used to retrieve session on response from eIDAS IdP | eidas-idp-ms |eidas-idp-ms| String | - |- |
 | derivation| Type of derivation requested | apigw-client |derivation| String | - |Null, UUID|
