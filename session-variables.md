@@ -1,8 +1,8 @@
 Note: Currently this is not a full list as some session variables are captured in the [interface-specs YAML](https://github.com/EC-SEAL/interface-specs/blob/master/SEAL_Interfaces.yaml) and thus not specified here, such as dataSet, dataStore.
-
+<sub>
 | Variable | Description | Set by   | Used by | Format | structure | Possible values |
 | -------- |:-----------:|:---------|:--------| :-----:|:---------:| ----------------|
-| authenticatedSubject | Stores the authenticated identity (eIDAS or eduGAIN)  | edugain-idp, eidas-idp-ms | apigw-client, derivation| String | dataSet | - |
+| <sub>authenticatedSubject</sub>| <sub>Stores the authenticated identity (eIDAS or eduGAIN)</sub>  | <sub>edugain-idp, eidas-idp-ms</sub> | <sub>apigw-client, derivation</sub>|<sub> String </sub>| <sub>dataSet</sub>| - |
 | ClientCallbackAddr | URL callback address to module that sent the front-channel API | dashboard, request-manager ms |edugain-idp, eidas-idp-ms, perseal, vc-issuer, link-service, derivation| String | URL|- || edugain-session| Identifier used to retrieve session on response from eduGAIN IdP | edugain-idp |edugain-idp| String | - |- |
 | eidas-session| Identifier used to retrieve session on response from eIDAS IdP | eidas-idp-ms |eidas-idp-ms| String | - |- |
 | derivation| Type of derivation requested | apigw-client |derivation| String | - |Null, UUID|
@@ -14,3 +14,5 @@ Note: Currently this is not a full list as some session variables are captured i
 | spRequestEP | The SPms end point that indicates the type of request received from the SP | SPms |request-manager| String | - | Null, auth_request, data_query |
 | spRequestSource | If the source is identified in a variable in the query from the SP, this is indicated otherwise it is set as Discovery | SPms |request-manager| String | - | Discovery, PDS, SSI, eIDAS, eduGAIN |
 | ssiWallet| The wallet type requested | SPms, apigw-client |request-manager, vc-issuer| String | - | Null, uPort |
+
+</sub>
